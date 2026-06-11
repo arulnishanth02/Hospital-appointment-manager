@@ -1,0 +1,18 @@
+/hospital-project
+|
+|-- app.py              
+|-- database_setup.sql   
+|-- requirements.txt     
+|
+|-- /templates
+|   |-- _layout.html     
+|   |-- login.html       
+|   |-- register.html    
+|   |-- dashboard.html   
+|
+|-- /static
+    |-- /css
+    |   |-- style.css    
+    |
+    |-- /js
+        |-- main.js      

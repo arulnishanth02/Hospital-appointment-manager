@@ -1,0 +1,33 @@
+{% extends "_layout.html" %}
+{% block content %}
+    <div class="dashboard-container">
+        <h1 id="dashboard-title">Loading Dashboard...</h1>
+
+        <div id="alert-container"></div>
+
+        <div id="patient-view" class="view-section" style="display:none;">
+            <h2>Book a New Appointment</h2>
+            <form id="book-appointment-form" class="form-container small-form">
+                <div class="form-group">
+                    <label for="doctor-select">Doctor</label>
+                    <select id="doctor-select" required></select>
+                </div>
+                <div class="form-group">
+                    <label for="appointment-time">Date and Time</label>
+                    <input type="datetime-local" id="appointment-time" required>
+                </div>
+                <div class="form-group">
+                    <label for="reason">Reason for Visit</label>
+                    <textarea id="reason" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Book Appointment</button>
+            </form>
+        </div>
+
+        <h2>Your Appointments</h2>
+        <div id="appointments-list-container">
+            <p>Loading appointments...</p>
+        </div>
+
+    </div>
+{% endblock %}
